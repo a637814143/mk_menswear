@@ -1,0 +1,25 @@
+# Frontend
+front_vue/node_modules/
+front_vue/dist/
+front_vue/.idea/
+front_vue/.vscode/
+front_vue/.DS_Store
+front_vue/.vite/
+
+# Backend
+demo/target/
+demo/logs/
+demo/.idea/
+demo/.vscode/
+
+# Generic
+**/node_modules/
+**/dist/
+uploads/
+.DS_Store
+Thumbs.db
+*.log
+
+# Secrets
+api_key.txt
+password.txt
